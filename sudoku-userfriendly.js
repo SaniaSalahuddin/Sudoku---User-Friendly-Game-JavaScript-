@@ -103,6 +103,7 @@ document.getElementById('hardbtn').addEventListener('click',()=>{
 
 document.getElementById('new').addEventListener('click',()=>{
    time=0;
+  error=0;
        clearInterval(interval);
     setTime();
     if(data===null){
