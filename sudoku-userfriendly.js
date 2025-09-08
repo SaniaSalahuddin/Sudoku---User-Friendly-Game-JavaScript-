@@ -104,6 +104,7 @@ document.getElementById('hardbtn').addEventListener('click',()=>{
 document.getElementById('new').addEventListener('click',()=>{
    time=0;
   error=0;
+    document.getElementById('error').innerText = `x${error}`;
        clearInterval(interval);
     setTime();
     if(data===null){
