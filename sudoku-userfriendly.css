@@ -1,0 +1,162 @@
+
+body{
+    margin: 20px 80px;
+    background-color: rgb(237, 237, 238);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+background-color: rgb(174, 216, 252);
+color: black;
+}
+.data{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top:10px;
+    margin-bottom: 10px;
+  
+
+}
+.col1{
+gap: 10px;
+}
+#easybtn, #medbtn, #hardbtn{
+    background-color: whitesmoke;
+  border: none;
+  width: 80px;
+  height: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 1px solid rgb(148, 147, 147);
+  
+    
+}
+hr{
+    font-size: 20px;
+    font-weight: bold;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3px;
+      margin-top: 10px;
+}
+.selectbtn{
+        background-color: rgb(160, 161, 163);
+
+}
+#new{
+    width: 150px;
+    height: 30px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border: none;
+    cursor: pointer;
+     border-radius: 10px;
+ border: 1px solid rgb(148, 147, 147);
+}
+#new:hover{
+    background-color: cadetblue;
+}
+#time{
+   background-color: whitesmoke;
+  border: none;
+  width: 80px;
+  height: 30px;
+
+  font-weight: bold;
+  padding: 07px 30px;
+   border-radius: 10px;
+ border: 1px solid rgb(148, 147, 147);   
+}
+#error{
+       background-color: rgb(226, 11, 11);
+  border: none;
+  width: 50px;
+  height: 30px;
+  font-weight: bold;
+  border-radius: 10px;
+  border: 1px solid red;
+ 
+}
+.new{
+    background-color: rgb(120, 147, 173);
+}
+#solve{
+      background-color: rgb(153, 241, 113);
+  border: none;
+  width: 80px;
+  height: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 1px solid rgb(12, 70, 7);
+  
+}
+#solve:active{
+    background-color: rgb(7, 150, 19);
+}
+.selectTile{
+    background-color: rgb(93, 173, 219);
+}
+#board{
+    width: 450px;
+    height: 450px;
+  
+    display: flex;
+    flex-wrap: wrap;
+  margin-left: 50%;
+
+    
+}
+
+.tile{
+    width: 48px;
+    height: 48px;
+    border: 1px solid rgb(0, 89, 255);
+    font-size: 20px;
+   
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#digit{
+    width: 50px;
+    height: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    margin-right: 50%;
+  
+
+}
+.num{
+width: 44px;
+height: 44px;
+border: 1px solid rgb(7, 61, 112);
+background-color: skyblue;
+margin:2px;
+display: flex;
+justify-content: center;
+align-items: center;
+font-weight: bold;
+font-size: 20px;
+cursor: pointer;
+border-radius: 10px;
+}
+.selectNumber{
+    background-color: rgb(41, 72, 248);
+}
+
+.vertical{
+   border-right: 1px solid rgb(2, 2, 56);
+}
+.horizontal{
+    border-bottom: 1px solid rgb(2, 2, 56);
+}
+.color{
+    background-color: rgb(131, 170, 253);
+}
+.red{
+    color: rgb(226, 39, 39);
+}
